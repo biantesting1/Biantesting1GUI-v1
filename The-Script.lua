@@ -526,4 +526,13 @@ FunctionManager:register("Decal Spam", function()
 	end
 end, "Troll", "NOT FE")
 
+FunctionManager:register("fly gui", function()
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-FLY-GUI-V11-205450"))()
+end, "Troll", "haha")
+
+FunctionManager:register("1341GUI V2 ", function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ib4444778/1341GUuiv1/refs/heads/main/V2_newfixed.lua"))()
+end, "Troll", "hehe")
+
 updateGrid()
+		
